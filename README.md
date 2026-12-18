@@ -13,7 +13,6 @@ Sou formado em Engenharia Civil e passei por construção, corretagem de seguros
 | [Turnover](https://github.com/Mathsnts18/diminuicao_turnover) | Análise de saída de funcionários. | Python, pandas |
 | [Health analytics](https://github.com/Mathsnts18/health_analytics) | Análise exploratória de dados de saúde. | Python, pandas |
 
-> Em breve: sistema de recomendação de produtos (regras de associação + backtest temporal) com dados públicos, e um pipeline em DuckDB com camadas bronze, silver e gold.
 
 ## Stack
 
