@@ -10,6 +10,7 @@ Sou formado em Engenharia Civil e passei por construção, corretagem de seguros
 |---|---|---|
 | [Preço de apartamentos em Santos](https://github.com/Mathsnts18/SantosApartmentPricing) | Prevê o preço de imóveis com dados reais do Zap Imóveis, comparando 4 modelos. CatBoost com MAE médio de R$ 160 mil na validação cruzada. | Python, CatBoost, MLflow, Streamlit |
 | [Risco de crédito](https://github.com/Mathsnts18/CreditRiskModel) | Identifica inadimplência em 30 mil contas (22% de inadimplentes) e simula o ganho de agir sobre os clientes de maior risco. | XGBoost, scikit-learn, MLflow, Streamlit |
+| [Qual o N? Segmentação PF x PJ](https://github.com/Mathsnts18/qual-o-n-segmentacao-pix) | Define a partir de quantos PIX por mês um usuário é provável PJ, usando EDA e Teorema de Bayes. Com corte em 40 PIX: precisão de 70% e recall de 69%. | Python, pandas, matplotlib |
 | [Turnover](https://github.com/Mathsnts18/diminuicao_turnover) | Análise de saída de funcionários. | Python, pandas |
 | [Health analytics](https://github.com/Mathsnts18/health_analytics) | Análise exploratória de dados de saúde. | Python, pandas |
 
